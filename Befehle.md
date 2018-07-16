@@ -60,7 +60,7 @@
 | Verwendungsort | TextChannel |
 | Permissions | `BOT ADMIN` |
 
-## <a name="Ep"></a>EP
+## <a name="EP"></a>EP
 |  |  |
 | ------ | ------ |
 | Erklärung | Mit diesem Befehl kannst du die EP der Mitglieder kontrollieren. |
