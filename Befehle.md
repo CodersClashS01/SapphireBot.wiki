@@ -13,6 +13,9 @@
 | [warn](#Warn) | Verwarnt Nutzer |
 | [announce](#Announce) | Schreibe Ankündigungen |
 | [report](#Report) | Reporte andere Nutzer |
+| [bio](#Bio) | Verwalte deine Bio |
+| [profile](#Profile) | Öffne deine Profile-Card |
+| [vote](#Vote) | Erstelle Abstimmungen |
 | [shoot](#Shoot) | Erschieße Miglieder |
 | [smoke](#Smoke) | Rauche eine Zigarette |
 | [kiss](#Kiss) | Küsse Miglieder |
@@ -103,7 +106,7 @@
 | | `s!announce Krasses Feature!~Super duper Krass!` |
 | | <img src="https://i.imgur.com/ZF20Yev.png"/> |
 
-## <a name="Rerport"></a>Rerport
+## <a name="Report"></a>Report
 |  |  |
 | ------ | ------ |
 | Erklärung | Mit diesem Befehl kannst du andere Mitglieder Reporten. |
@@ -116,6 +119,41 @@
 |  | Dies ist wichtig, damit er auf jedem Guild funktioniert, auf dem Dieser Bot läuft. |
 | | Diese Konfiguration muss auf jedem Guild extra durchgeführt werden. |
 | Konfiguration | <a href="https://i.imgur.com/XuniEjN.png"><img src="https://i.imgur.com/XuniEjN.png"></a> |
+
+## <a name="Bio"></a>Bio
+|  |  |
+| ------ | ------ |
+| Erklärung | Mit diesem Befehl kannst du deine Bio verändern. |
+| Verwendung | ``s!bio [set/reset] <Text>`` |
+| Alias | bio|
+| Verwendungsort | TextChannel |
+| Permissions | / |
+| Weitere Infos | <a href="https://i.imgur.com/0r4KGvN.png"><img src="https://i.imgur.com/0r4KGvN.png"></a> |
+
+## <a name="Profile"></a>Profile
+|  |  |
+| ------ | ------ |
+| Erklärung | Mit diesem Befehl kannst du die "ProfileCard" von dir, oder von anderen Mitgliedern aufrufen. |
+| Verwendung | ``s!profile <@Mitglied/ID>`` |
+| Alias | profile, p |
+| Verwendungsort | TextChannel |
+| Permissions | / |
+
+## <a name="Vote"></a>Vote
+|  |  |
+| ------ | ------ |
+| Erklärung | Mit diesem Befehl kannst du die "ProfileCard" von dir, oder von anderen Mitgliedern aufrufen. |
+| Verwendung | ``vote [-c/-c -id/-q] <Channel-ID> [frage~antwort1~antwort2~antwort3~..]`` |
+| Argumente | |
+| | `-c` - Erstelle eine Umfrage |
+| | `-c -id [Channel-ID]` - Erstelle eine Umfrage in einem anderem Channel |
+| | `-q` - Beende deine aktuelle Umfrage |
+| Alias | vote, poll, ask |
+| Verwendungsort | TextChannel |
+| Permissions | / |
+| Weitere Infos | Deie Frage und die Antworten müssen, wie gezeigt, durch ein `~` getrennt werden. |
+| | `s!vote -c Teste Ich Vote?~Ja~Nein~Abonniere doch ConCode!` |
+| | <img src="https://i.imgur.com/syZiiWT.png"/> |
 
 ## <a name="Shoot"></a>Shoot
 |  |  |
