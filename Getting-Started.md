@@ -1,5 +1,3 @@
-# Getting Started
-
 Hier findest du alles, um den Sapphire Bot zum laufen zu bekommen.
 
 ##### Benötigte Software
