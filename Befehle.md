@@ -1,4 +1,4 @@
-#### Hier findest du ein Guide zu allen Befehlen im Sapphire BOT
+#### Hier findest du einen Guide zu allen Befehlen im Sapphire BOT
 
 ##### Offizielle Befehlsliste
 
