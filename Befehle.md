@@ -28,7 +28,7 @@
 | [overwatch](#Overwatch) | Checke deine Overwatch-Stats |
 | [paladins](#Paladins) | Checke deine Paladins-Stats |
 
-##### Argumenten Legende
+##### <a name="Argumente"></a>Argumenten Legende
 
 | Befehl | Beschreibung |
 | ------ | ------ |
