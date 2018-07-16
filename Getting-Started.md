@@ -48,7 +48,7 @@ Gib bei dem Nächsten Schritt bitte die IP oder URL zu deiner MySQL Datenbank an
 ```console
 [INPUT] Bitte gib die Adresse zu deiner MySQL Datenbank an (localhost wenn auf gleichem Server):_
 ```
-Gib dei dem nächsten Schritt bitte den Port zu deiner Datenbank an. *(In den meisten Fällen ist dieser 3306)*
+Gib bei dem nächsten Schritt bitte den Port zu deiner Datenbank an. *(In den meisten Fällen ist dieser 3306)*
 ```console
 [INPUT] Bitte gib den Port zu deiner MySQL Datenbank an (Wenn unbekannt 3306 eingeben):_
 ```
