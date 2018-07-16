@@ -88,7 +88,11 @@
 |  |  |
 | ------ | ------ |
 | Erklärung | Mit diesem Befehl kannst du Mitglieder als Reaktion auf Regelverstöße verwarnen. |
-| Verwendung | ``s!warn <-l> <@Mitglied/ID> <Regelverstoß>`` |
+| Verwendung | ``s!warn <-l/-c> <@Mitglied/ID> <Regelverstoß>`` |
+| Argumente | |
+| | `-l` - Listet alle Warns auf diesem Guild auf |
+| | `-l [@Mitglied/ID]` - Listet alle Warns von diesem User auf |
+| | `-c [@Mitglied/ID] [Grund]` - Verwarnt einen Nutzer |
 | Alias | warn |
 | Verwendungsort | TextChannel |
 | Permissions | `Permission.MANAGE_SERVER` |
