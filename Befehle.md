@@ -13,6 +13,7 @@
 | [announce](#Announce) | Schreibe Ankündigungen |
 | [report](#Report) | Reporte andere Nutzer |
 | [bio](#Bio) | Verwalte deine Bio |
+| [rep](#Rep) | Verteile den anderen Usern einen Ruf |
 | [profile](#Profile) | Öffne deine Profile-Card |
 | [vote](#Vote) | Erstelle Abstimmungen |
 | [shoot](#Shoot) | Erschieße Miglieder |
@@ -71,7 +72,7 @@
 | | ``s!ep reset @ConCode`` - Setzt die EP von "@ConCode" auf "0" zurück.|
 | Alias | ep |
 | Verwendungsort | TextChannel |
-| Permissions | `Permission.ADMINISTRATOR` |
+| Permissions | `BOT ADMIN` |
 | Weitere Infos | EP erhält man durch das schreiben in TextChannels. Hierbei ist die Rechnung: `Länge÷5` |
 |  | Angenommen, Nachrichtenlänge = 100 Zeichen, ``100÷5 = 5``. Der Nutzer erhält 5 EP. |
 
@@ -132,6 +133,15 @@
 | Verwendungsort | TextChannel |
 | Permissions | / |
 | Weitere Infos | <a href="https://i.imgur.com/0r4KGvN.png"><img src="https://i.imgur.com/0r4KGvN.png"></a> |
+
+## <a name="Rep"></a>Rep
+|  |  |
+| ------ | ------ |
+| Erklärung | Mit diesem Befehl kannst du deine Bio verändern. |
+| Verwendung | ``s!rep [+/-/set] [@Mitglied] <Anzahl>`` |
+| Alias | rep |
+| Verwendungsort | TextChannel |
+| Permissions | / |
 
 ## <a name="Profile"></a>Profile
 |  |  |
