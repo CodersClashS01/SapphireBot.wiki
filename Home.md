@@ -6,4 +6,5 @@ Welcome to the vectorBot Wiki! Here you can read everything about the VektorBot!
 
 # Index
   - [Getting Started](https://github.com/ConCodeDC/SapphireBot/wiki/Getting-Started)
-  - [Befehle](https://github.com/ConCodeDC/SapphireBot/wiki/Befehle)
+  - [Befehle](https://github.com/CodersClashS01/SapphireBot/wiki/Befehle)
+  - [FAQ](https://github.com/CodersClashS01/SapphireBot/wiki/FAQ)
