@@ -10,7 +10,7 @@ Hier findest du alles, um den Sapphire Bot zum laufen zu bekommen.
 ##### Linux
   - Nutzer hinzufügen ``adduser sapphire``
   - In Nutzer einloggen und zum Hauptverzeichnis wechseln ``su sapphire`` und ``cd ~``
-  - Git Repo herunterladen ``git clone https://github.com/ConCodeDC/SapphireBot.git ``
+  - Git Repo herunterladen ``git clone https://github.com/CodersClashS01/SapphireBot.git ``
     - *optional* In Root einloggen ``su root``
     - *optional* Screen erstellen ``screen -S SappphireBot`` *(Ein Screen sorgt dafür, dass  der Bot in einer eigenen Session weiter läuft)*
     - Falls du nun immer noch im ``root`` User bist, logge dich in unseren neuen User ein ``su sapphire``
@@ -24,7 +24,7 @@ Hier findest du alles, um den Sapphire Bot zum laufen zu bekommen.
   - Und dann das Script starten ``./start``
 
 ##### Windows *(Bitte bachte, dass der Bot auf Linux ausgelegt ist. Falls möglich verwende eine Linux Distribution)*
-  - Git Repo [hier](https://github.com/ConCodeDC/SapphireBot) herunterladen
+  - Git Repo [hier](https://github.com/CodersClashS01/SapphireBot) herunterladen
   - Entpacke den Ordner in der .Zip Datei
   - Nun den Schritt [MySQL](#MySQL) ausführen
   - Starte die Datei `start.bat`
