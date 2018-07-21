@@ -9,7 +9,7 @@ Hier findest du alles, um den Sapphire Bot zum laufen zu bekommen.
 ### Step-by-Step Installation
 ##### Linux
   - Nutzer hinzufügen ``adduser sapphire``
-  - In Nutzer einloggen und zum Hauptverzeichnis wechseln ``su sapphire && cd ~``
+  - In Nutzer einloggen und zum Hauptverzeichnis wechseln ``su sapphire`` und ``cd ~``
   - Git Repo herunterladen ``git clone https://github.com/ConCodeDC/SapphireBot.git ``
     - *optional* In Root einloggen ``su root``
     - *optional* Screen erstellen ``screen -S SappphireBot`` *(Ein Screen sorgt dafür, dass  der Bot in einer eigenen Session weiter läuft)*
