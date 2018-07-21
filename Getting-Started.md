@@ -20,6 +20,7 @@ Hier findest du alles, um den Sapphire Bot zum laufen zu bekommen.
 
 ###### Möchtest du den Bot per Script starten dann...
   - Müssen wir erst einmal die Rechte festlegen ``chmod 744 start``
+  - Nun musst du die Datei executable machen ``chmod +x start``
   - Und dann das Script starten ``./start``
 
 ##### Windows *(Bitte bachte, dass der Bot auf Linux ausgelegt ist. Falls möglich verwende eine Linux Distribution)*
