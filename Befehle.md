@@ -28,7 +28,7 @@
 | [coolify](#Coolify) | Lässt text cool aussehen |
 | [overwatch](#Overwatch) | Checke deine Overwatch-Stats |
 | [paladins](#Paladins) | Checke deine Paladins-Stats |
-| [blackjack](#Blackjack) | Checke deine Paladins-Stats |
+| [blackjack](#Blackjack) | Spiele Blackjack |
 
 ##### <a name="Argumente"></a>Argumenten Legende
 
