@@ -28,6 +28,7 @@
 | [coolify](#Coolify) | Lässt text cool aussehen |
 | [overwatch](#Overwatch) | Checke deine Overwatch-Stats |
 | [paladins](#Paladins) | Checke deine Paladins-Stats |
+| [blackjack](#Blackjack) | Checke deine Paladins-Stats |
 
 ##### <a name="Argumente"></a>Argumenten Legende
 
@@ -282,4 +283,22 @@
 | Verwendungsort | TextChannel |
 | Permissions | / |
 | Weitere Infos | Zur Zeit können nur Stats, aus den PC Servern von Paladins ausgelesen werden. |
+
+## <a name="Blackjack"></a>Blackjack
+|  |  |
+| ------ | ------ |
+| Erklärung | Mit diesem Befehl kannst du Blackjack spielen. |
+| Verwendung | ``s!blackjack [-s/leave/end/hit/stand] <create/join/start> <Angabe>`` |
+| Beispiele | |
+| | ``s!blackjack s create`` - Erstellt eine neue Session. |
+| | ``s!blackjack s join [SessionID]`` - Titt einer bestehenden Session bei. |
+| | ``s!blackjack s start`` - Startet die derzeitige Session, falls du der Host bist. |
+| | ``s!blackjack hit`` - Zieht eine neue Karte vom Croupier. |
+| | ``s!blackjack stand`` - Du setzt auf deine jetzige Zahl. |
+| | ``s!blackjack leave`` - Verlässt die derzeitige Session, wenn du nicht an der Reihe bist. |
+| | ``s!blackjack end`` - Beendet die derzeitige Session sofort, falls du der Host bist. |
+| Alias | blackjack, jack |
+| Verwendungsort | TextChannel |
+| Permissions | / |
+| Weitere Infos | Die Karte ``ass`` zählt wird hier als ``1`` gezählt. |
 
