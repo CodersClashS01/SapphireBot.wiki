@@ -288,7 +288,7 @@
 |  |  |
 | ------ | ------ |
 | Erklärung | Mit diesem Befehl kannst du Blackjack spielen. |
-| Verwendung | ``s!blackjack [-s/leave/end/hit/stand] <create/join/start> <Angabe>`` |
+| Verwendung | ``s!blackjack [s/leave/end/hit/stand] <create/join/start> <Angabe>`` |
 | Beispiele | |
 | | ``s!blackjack s create`` - Erstellt eine neue Session. |
 | | ``s!blackjack s join [SessionID]`` - Titt einer bestehenden Session bei. |
