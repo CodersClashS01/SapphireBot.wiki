@@ -1,4 +1,4 @@
-Welcome to the vectorBot Wiki! Here you can read everything about the VektorBot! 
+Welcome to the SapphireBot Wiki! Hier findest du alle Infos, über den SapphireBot.
 >Bitte behaltet im Hinterkopf, dass der SapphireBot entwickelt wurde, um auf einem Guild pro Instanz zu laufen.
 >Er ist allerdings fähig mehrere Guilds zu handeln.
 
